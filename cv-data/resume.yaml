@@ -1437,6 +1437,9 @@ languages:
     fluency: intermediate
 
 conferences:
+  - { id: conf-colm-2026, name: COLM 2026, start_date: "2026-10-06", end_date: "2026-10-09", location: "San Francisco, CA", role: attendee }
+  - { id: conf-agentic-ai-summit-2026, name: Agentic AI Summit, start_date: "2026-08-01", end_date: "2026-08-02", location: "Berkeley, CA", role: attendee }
+  - { id: conf-ai-engineer-2026, name: AI Engineer World's Fair, start_date: "2026-06-29", end_date: "2026-07-02", location: "San Francisco, CA", role: attendee }
   - { id: conf-coding-agents-2026, name: "Coding Agents: AI Driven Dev Conference", start_date: "2026-03-03", end_date: "2026-03-04", location: "San Francisco, CA", role: attendee }
   - { id: conf-neurips-2025, name: NeurIPS 2025, start_date: "2025-12-02", end_date: "2025-12-07", location: "San Diego, CA", role: attendee }
   - { id: conf-dagi-summit-2025, name: Decentralized AGI Summit (dAGI), start_date: "2025-10-24", end_date: "2025-10-24", location: "San Francisco, CA", role: attendee }

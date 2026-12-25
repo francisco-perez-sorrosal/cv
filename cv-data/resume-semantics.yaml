@@ -943,6 +943,38 @@ annotations:
         rationale: Middleware-focused open source consortium
 
   # --- New 2025-2026 Conferences ---
+  - entryId: conf-colm-2026
+    topics:
+      - topicId: ai.llm
+        confidence: 0.95
+        provenance: llm
+        rationale: COLM 2026 — Conference on Language Modeling, research venue dedicated to language models
+        primary: true
+      - topicId: ai.nlp
+        confidence: 0.80
+        provenance: llm
+        rationale: Language modeling research rooted in natural language processing
+
+  - entryId: conf-agentic-ai-summit-2026
+    topics:
+      - topicId: ai.agentic
+        confidence: 0.92
+        provenance: llm
+        rationale: Agentic AI Summit dedicated to autonomous agent systems and workflows
+        primary: true
+
+  - entryId: conf-ai-engineer-2026
+    topics:
+      - topicId: ai
+        confidence: 0.90
+        provenance: llm
+        rationale: AI Engineer World's Fair — applied AI engineering and deployment
+        primary: true
+      - topicId: ai.agentic
+        confidence: 0.80
+        provenance: llm
+        rationale: Tracks on agent engineering and LLM-based engineering tools
+
   - entryId: conf-coding-agents-2026
     topics:
       - topicId: ai.agentic
