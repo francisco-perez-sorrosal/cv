@@ -427,7 +427,7 @@ work:
             the task at hand.
           - >-
             Paper published: 'Multilingual taxonomic web page classification
-            for contextual targeting at Yahoo' (ACM SIGKDD 2022, 10 Citations).
+            for contextual targeting at Yahoo' (ACM SIGKDD 2022, {citations:pub-multilingual-taxonomic-2022} Citations).
         keywords:
           - Contextual Targeting
           - Multi-label Classification
@@ -540,7 +540,7 @@ work:
         achievements:
           - >-
             Paper published in ACL 2019: 'Hierarchical transfer learning for
-            multi-label text classification'. 185 Citations.
+            multi-label text classification'. {citations:pub-htl-acl-2019} Citations.
         keywords:
           - Transfer Learning
           - Multi-label Classification
@@ -649,7 +649,7 @@ work:
           - "Omid presented at Hadoop Summit, 2016, San Jose, CA (USA)."
           - >-
             Paper: 'Omid, reloaded: scalable and Highly-Available transaction
-            processing' (USENIX FAST 2017, 24 Citations).
+            processing' (USENIX FAST 2017, {citations:pub-omid-reloaded-2017} Citations).
         keywords:
           - Apache Omid
           - Open Source

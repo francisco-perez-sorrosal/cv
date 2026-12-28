@@ -1095,7 +1095,7 @@ relationships:
   - sourceId: proj-hierarchical-transfer-learning-2018
     targetId: pub-htl-acl-2019
     type: published-as
-    description: Hierarchical transfer learning work produced ACL 2019 paper (185 citations)
+    description: Hierarchical transfer learning work produced ACL 2019 paper ({citations:pub-htl-acl-2019} citations)
     provenance: llm
     confidence: 0.95
 
@@ -1123,7 +1123,7 @@ relationships:
   - sourceId: proj-phd-thesis-2003
     targetId: pub-ws-replication-2006
     type: published-as
-    description: PhD research on WS replication published at WWW 2006 (211 citations)
+    description: PhD research on WS replication published at WWW 2006 ({citations:pub-ws-replication-2006} citations)
     provenance: llm
     confidence: 0.85
 
@@ -1190,28 +1190,28 @@ relationships:
   - sourceId: proj-phd-thesis-2003
     targetId: pub-ha-long-running-2006
     type: published-as
-    description: PhD research on HA long-running transactions published at IEEE ICDCS 2006 (32 citations)
+    description: PhD research on HA long-running transactions published at IEEE ICDCS 2006 ({citations:pub-ha-long-running-2006} citations)
     provenance: llm
     confidence: 0.85
 
   - sourceId: proj-phd-thesis-2003
     targetId: pub-scalability-jonas-2010
     type: published-as
-    description: PhD research on JOnAS scalability published at EDCC 2010 (9 citations)
+    description: PhD research on JOnAS scalability published at EDCC 2010 ({citations:pub-scalability-jonas-2010} citations)
     provenance: llm
     confidence: 0.85
 
   - sourceId: proj-phd-thesis-2003
     targetId: pub-architectural-patterns-2009
     type: published-as
-    description: PhD research on architectural patterns published in Springer 2009 (16 citations)
+    description: PhD research on architectural patterns published in Springer 2009 ({citations:pub-architectural-patterns-2009} citations)
     provenance: llm
     confidence: 0.85
 
   - sourceId: proj-phd-thesis-2003
     targetId: pub-zenflow-2005
     type: published-as
-    description: PhD research on web service composition published at IEEE VL/HCC 2005 (48 citations)
+    description: PhD research on web service composition published at IEEE VL/HCC 2005 ({citations:pub-zenflow-2005} citations)
     provenance: llm
     confidence: 0.80
 
@@ -1484,7 +1484,7 @@ skillProficiency:
     provenance: llm
     evidence: >-
       7+ years of multi-label classification across SVM, LSTM, BERT, T5.
-      Published at ACL 2019 (185 citations) and SIGKDD 2022. Patent granted.
+      Published at ACL 2019 ({citations:pub-htl-acl-2019} citations) and SIGKDD 2022. Patent granted.
 
   - topicId: ai.ml.entity-matching
     level: expert
@@ -1514,7 +1514,7 @@ skillProficiency:
     provenance: llm
     evidence: >-
       Novel hierarchical transfer learning strategy published at ACL 2019
-      (185 citations). Applied across multiple production systems.
+      ({citations:pub-htl-acl-2019} citations). Applied across multiple production systems.
 
   - topicId: ai.nlp
     level: advanced
@@ -1549,8 +1549,8 @@ skillProficiency:
     level: expert
     provenance: llm
     evidence: >-
-      PhD research on vertical replication. Publications at WWW 2006 (211 citations),
-      Middleware 2007 (46 citations), VLDB Journal (45 citations).
+      PhD research on vertical replication. Publications at WWW 2006 ({citations:pub-ws-replication-2006} citations),
+      Middleware 2007 ({citations:pub-cache-replication-2007} citations), VLDB Journal ({citations:pub-elastic-si-cache-2011} citations).
 
   - topicId: systems.high-availability
     level: expert
