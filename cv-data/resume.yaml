@@ -427,7 +427,7 @@ work:
             the task at hand.
           - >-
             Paper published: 'Multilingual taxonomic web page classification
-            for contextual targeting at Yahoo' (ACM SIGKDD 2022, 7 Citations).
+            for contextual targeting at Yahoo' (ACM SIGKDD 2022, 10 Citations).
         keywords:
           - Contextual Targeting
           - Multi-label Classification
@@ -540,7 +540,7 @@ work:
         achievements:
           - >-
             Paper published in ACL 2019: 'Hierarchical transfer learning for
-            multi-label text classification'. 127 Citations.
+            multi-label text classification'. 185 Citations.
         keywords:
           - Transfer Learning
           - Multi-label Classification
@@ -649,7 +649,7 @@ work:
           - "Omid presented at Hadoop Summit, 2016, San Jose, CA (USA)."
           - >-
             Paper: 'Omid, reloaded: scalable and Highly-Available transaction
-            processing' (USENIX FAST 2017, 20 Citations).
+            processing' (USENIX FAST 2017, 24 Citations).
         keywords:
           - Apache Omid
           - Open Source
@@ -1046,88 +1046,98 @@ work:
 
 patents:
   - id: patent-text-content-images-2025
-    number: "18/512,871"
+    number: "12,561,867"
     title: Systems and methods for automatically adding text content to generated images
-    date: "2025"
-    status: application
+    date: "2026"
+    status: granted
+    url: https://patents.google.com/patent/US12561867B2/en
     inventors: []
 
   - id: patent-webpage-classification-2024
-    number: "18/365,941"
+    number: "12,724,835"
     title: Method and system for webpage classification and content delivery
-    date: "2024"
-    status: application
+    date: "2026"
+    status: granted
+    url: https://patents.google.com/patent/US12724835B2/en
     inventors: []
 
 publications:
+  - id: pub-ensemble-distillation-2024
+    name: Multilingual Taxonomic Web Page Categorization Through Ensemble Knowledge Distillation
+    publisher: IEEE Transactions on Knowledge and Data Engineering 2024
+    release_date: "2024"
+    url: https://doi.org/10.1109/TKDE.2024.3406368
+    citations: 3
+    authors: []
+
   - id: pub-multilingual-taxonomic-2022
     name: Multilingual taxonomic web page classification for contextual targeting at Yahoo
     publisher: ACM SIGKDD 2022
     release_date: "2022"
-    citations: 7
+    citations: 10
     authors: []
 
   - id: pub-omid-reloaded-2017
     name: "Omid, reloaded: scalable and Highly-Available transaction processing"
     publisher: USENIX FAST 2017
     release_date: "2017"
-    citations: 20
+    citations: 24
     authors: []
 
   - id: pub-elastic-si-cache-2011
     name: "Elastic SI-Cache: Consistent and Scalable Caching in Multi-Tier Architectures"
     publisher: VLDB Journal 2011
     release_date: "2011"
-    citations: 44
+    citations: 45
     authors: []
 
   - id: pub-scalability-jonas-2010
     name: "Scalability Evaluation of the Replication Support of JOnAS, an Industrial J2EE Application Server"
     publisher: EDCC Conf. 2010
     release_date: "2010"
-    citations: 10
+    citations: 9
     authors: []
 
   - id: pub-architectural-patterns-2009
-    name: A System of Architectural Patterns for Scalable, Consistent and Highly Available Multi-tier Service Oriented Infrastructure
+    name: A System of Architectural Patterns for Scalable, Consistent and Highly Available Multi-tier Service-Oriented Infrastructures
     publisher: Architecting Dependable Systems VI, Springer 2009
     release_date: "2009"
-    citations: 13
+    citations: 16
     authors: []
 
   - id: pub-cache-replication-2007
     name: Consistent and Scalable Cache Replication for Multi-tier J2EE Applications
     publisher: ACM/IFIP/USENIX Middleware Conf. 2007
     release_date: "2007"
-    citations: 43
+    citations: 46
     authors: []
 
   - id: pub-ws-replication-2006
     name: "WS-Replication: A Framework for Highly Available Web Services"
     publisher: ACM WWW Conf. 2006
     release_date: "2006"
-    citations: 230
+    citations: 211
     authors: []
 
   - id: pub-ha-long-running-2006
     name: Highly Available Long Running Transactions and Activities for J2EE Applications
     publisher: IEEE ICDCS Conf. 2006
     release_date: "2006"
-    citations: 28
+    citations: 32
     authors: []
 
   - id: pub-zenflow-2005
-    name: "ZenFlow: A Visual Tool for Web Service Composition"
+    name: "ZenFlow: A Visual Web Service Composition Tool for BPEL4WS"
     publisher: IEEE VL/HCC Conf. 2005
     release_date: "2005"
-    citations: 53
+    citations: 48
     authors: []
 
   - id: pub-htl-acl-2019
     name: Hierarchical transfer learning for multi-label text classification
     publisher: ACL 2019
     release_date: "2019"
-    citations: 127
+    citations: 185
     authors: []
 
 education:

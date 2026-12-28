@@ -551,6 +551,22 @@ annotations:
         rationale: Middleware research in distributed systems
 
   # --- Publications ---
+  - entryId: pub-ensemble-distillation-2024
+    topics:
+      - topicId: ai.ml.knowledge-distillation
+        confidence: 0.95
+        provenance: llm
+        rationale: Ensemble of teacher models distilled into one multilingual model
+        primary: true
+      - topicId: ai.ml.classification
+        confidence: 0.95
+        provenance: llm
+        rationale: Taxonomic web page classification
+      - topicId: ai.nlp
+        confidence: 0.85
+        provenance: llm
+        rationale: One model for web content in five languages
+
   - entryId: pub-multilingual-taxonomic-2022
     topics:
       - topicId: ai.ml.classification
@@ -646,7 +662,7 @@ annotations:
       - topicId: research.patents
         confidence: 1.0
         provenance: llm
-        rationale: Patent application
+        rationale: Granted patent
 
   - entryId: patent-webpage-classification-2024
     topics:
@@ -658,7 +674,7 @@ annotations:
       - topicId: research.patents
         confidence: 1.0
         provenance: llm
-        rationale: Patent application
+        rationale: Granted patent
 
   # --- Education ---
   - entryId: edu-upm-phd
@@ -1069,10 +1085,17 @@ relationships:
     provenance: llm
     confidence: 0.95
 
+  - sourceId: proj-contextual-targeting-2021
+    targetId: pub-ensemble-distillation-2024
+    type: published-as
+    description: The models launched for contextual targeting at Yahoo are described in the IEEE TKDE 2024 paper
+    provenance: llm
+    confidence: 0.95
+
   - sourceId: proj-hierarchical-transfer-learning-2018
     targetId: pub-htl-acl-2019
     type: published-as
-    description: Hierarchical transfer learning work produced ACL 2019 paper (127 citations)
+    description: Hierarchical transfer learning work produced ACL 2019 paper (185 citations)
     provenance: llm
     confidence: 0.95
 
@@ -1100,7 +1123,7 @@ relationships:
   - sourceId: proj-phd-thesis-2003
     targetId: pub-ws-replication-2006
     type: published-as
-    description: PhD research on WS replication published at WWW 2006 (230 citations)
+    description: PhD research on WS replication published at WWW 2006 (211 citations)
     provenance: llm
     confidence: 0.85
 
@@ -1167,28 +1190,28 @@ relationships:
   - sourceId: proj-phd-thesis-2003
     targetId: pub-ha-long-running-2006
     type: published-as
-    description: PhD research on HA long-running transactions published at IEEE ICDCS 2006 (28 citations)
+    description: PhD research on HA long-running transactions published at IEEE ICDCS 2006 (32 citations)
     provenance: llm
     confidence: 0.85
 
   - sourceId: proj-phd-thesis-2003
     targetId: pub-scalability-jonas-2010
     type: published-as
-    description: PhD research on JOnAS scalability published at EDCC 2010 (10 citations)
+    description: PhD research on JOnAS scalability published at EDCC 2010 (9 citations)
     provenance: llm
     confidence: 0.85
 
   - sourceId: proj-phd-thesis-2003
     targetId: pub-architectural-patterns-2009
     type: published-as
-    description: PhD research on architectural patterns published in Springer 2009 (13 citations)
+    description: PhD research on architectural patterns published in Springer 2009 (16 citations)
     provenance: llm
     confidence: 0.85
 
   - sourceId: proj-phd-thesis-2003
     targetId: pub-zenflow-2005
     type: published-as
-    description: PhD research on web service composition published at IEEE VL/HCC 2005 (53 citations)
+    description: PhD research on web service composition published at IEEE VL/HCC 2005 (48 citations)
     provenance: llm
     confidence: 0.80
 
@@ -1461,7 +1484,7 @@ skillProficiency:
     provenance: llm
     evidence: >-
       7+ years of multi-label classification across SVM, LSTM, BERT, T5.
-      Published at ACL 2019 (127 citations) and SIGKDD 2022. Patent filed.
+      Published at ACL 2019 (185 citations) and SIGKDD 2022. Patent granted.
 
   - topicId: ai.ml.entity-matching
     level: expert
@@ -1491,7 +1514,7 @@ skillProficiency:
     provenance: llm
     evidence: >-
       Novel hierarchical transfer learning strategy published at ACL 2019
-      (127 citations). Applied across multiple production systems.
+      (185 citations). Applied across multiple production systems.
 
   - topicId: ai.nlp
     level: advanced
@@ -1526,8 +1549,8 @@ skillProficiency:
     level: expert
     provenance: llm
     evidence: >-
-      PhD research on vertical replication. Publications at WWW 2006 (230 citations),
-      Middleware 2007 (43 citations), VLDB Journal (44 citations).
+      PhD research on vertical replication. Publications at WWW 2006 (211 citations),
+      Middleware 2007 (46 citations), VLDB Journal (45 citations).
 
   - topicId: systems.high-availability
     level: expert
