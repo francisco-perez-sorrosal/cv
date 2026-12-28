@@ -1467,15 +1467,17 @@ skillProficiency:
     level: expert
     provenance: llm
     evidence: >-
-      Led entity reconciliation across 52+ entity types. Unified type-agnostic
-      model replacing 30+ production models. 22% precision improvement.
+      Trained and optimized a unified, type-agnostic LM model for entity
+      matching. Precision +22.23% and recall +16.11% for Person; +5% and +4%
+      for Creative Works.
 
   - topicId: ai.deep-learning
     level: expert
     provenance: llm
     evidence: >-
       Extensive work with HuggingFace Transformers, BERT, T5, Llama 2.
-      Built production DL pipelines with NVIDIA Triton and Ray Serve.
+      Serving pipeline on NVIDIA Triton Server to deploy in production; Ray
+      Serve in a proof of concept.
 
   - topicId: ai.ml.knowledge-distillation
     level: advanced
@@ -1532,22 +1534,25 @@ skillProficiency:
     provenance: llm
     evidence: >-
       HA for Omid, JOnAS application server, and multi-tier architectures.
-      Commercial agreement with Bull SAS based on HA work.
+      UPM and Bull signed a pre-agreement to include the HA service in the
+      commercial version.
 
   # Engineering Skills
   - topicId: engineering.mlops
     level: advanced
     provenance: llm
     evidence: >-
-      Ray Serve deployment, NVIDIA Triton production serving, cloud migration
-      strategy at Yahoo DTO. MLOps pipeline development.
+      Serving pipeline on NVIDIA Triton Server to deploy in production. Ray
+      Serve proof of concept for cloud-based inference. Automated pipeline for
+      training entity reconciliation models.
 
   - topicId: engineering.cloud
     level: advanced
     provenance: llm
     evidence: >-
-      Led AI/ML cloud migration strategy at Yahoo. Kubernetes-based training
-      with k8s-make. AWS and GCP experience.
+      Led the discussions of the Model Development subgroup in Yahoo's AI/ML
+      cloud strategy working group. Kubernetes-based training with k8s-make.
+      AWS and GCP experience.
 
   - topicId: engineering.architecture
     level: expert
