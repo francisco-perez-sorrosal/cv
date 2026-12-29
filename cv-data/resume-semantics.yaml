@@ -239,6 +239,37 @@ annotations:
         confidence: 0.75
         provenance: llm
         rationale: Transformer-based language model training
+    impact:
+      - entryId: proj-entity-reconciliation-training-2023
+        metric: precision
+        value: "+22.23%"
+        scope: "Person entities, relative to production"
+        provenance: derived
+      - entryId: proj-entity-reconciliation-training-2023
+        metric: recall
+        value: "+16.11%"
+        scope: "Person entities, relative to production"
+        provenance: derived
+      - entryId: proj-entity-reconciliation-training-2023
+        metric: precision
+        value: "+5%"
+        scope: "Creative Works entities, relative to production"
+        provenance: derived
+      - entryId: proj-entity-reconciliation-training-2023
+        metric: recall
+        value: "+4%"
+        scope: "Creative Works entities, relative to production"
+        provenance: derived
+      - entryId: proj-entity-reconciliation-training-2023
+        metric: model size
+        value: "-33%"
+        scope: without compromising accuracy
+        provenance: derived
+      - entryId: proj-entity-reconciliation-training-2023
+        metric: type-specific production models replaced
+        value: "tens"
+        scope: Yahoo Knowledge Graph
+        provenance: derived
 
   - entryId: proj-entity-reconciliation-pipeline-2023
     topics:
@@ -251,6 +282,17 @@ annotations:
         confidence: 0.85
         provenance: llm
         rationale: Entity resolution pipeline design
+    impact:
+      - entryId: proj-entity-reconciliation-pipeline-2023
+        metric: models to maintain in production
+        value: "≈ 30 to 4"
+        scope: "solution devised for the main meta-entity types in Yahoo Knowledge"
+        provenance: derived
+      - entryId: proj-entity-reconciliation-pipeline-2023
+        metric: new entity types covered
+        value: "52"
+        scope: 20 of people and 32 of creative works
+        provenance: derived
 
   - entryId: proj-entity-reconciliation-inference-2023
     topics:
@@ -292,6 +334,17 @@ annotations:
         confidence: 0.85
         provenance: llm
         rationale: HuggingFace deep learning pipeline
+    impact:
+      - entryId: proj-kamino-mail-classification-2022
+        metric: deployable categories
+        value: "more than doubled"
+        scope: mail taxonomy
+        provenance: derived
+      - entryId: proj-kamino-mail-classification-2022
+        metric: performance
+        value: "+3.1-5.9%"
+        scope: "existing categories, relative to production; launched in Yahoo Mail"
+        provenance: derived
 
   # --- Yahoo DTO ---
   - entryId: work-yahoo-dto-2022
@@ -310,6 +363,22 @@ annotations:
         provenance: llm
         rationale: ML/DL practitioner tooling and frameworks strategy
 
+  - entryId: proj-aiml-working-group-2022
+    topics:
+      - topicId: leadership.strategy
+        confidence: 0.95
+        provenance: llm
+        rationale: Requirements and recommendations for AI/ML across the company
+        primary: true
+      - topicId: engineering.mlops
+        confidence: 0.85
+        provenance: llm
+        rationale: Standards, tools and frameworks for model development
+      - topicId: engineering.cloud
+        confidence: 0.85
+        provenance: llm
+        rationale: Move from on-premises to cloud infrastructure
+
   # --- Yahoo Ads ---
   - entryId: work-yahoo-ads-2021
     topics:
@@ -326,6 +395,33 @@ annotations:
         confidence: 0.70
         provenance: llm
         rationale: Knowledge transfer to Ads team
+
+  - entryId: proj-contextual-targeting-2021
+    topics:
+      - topicId: ai.ml.classification
+        confidence: 0.95
+        provenance: llm
+        rationale: Hierarchical multi-label classification of web pages into a taxonomy
+        primary: true
+      - topicId: ai.ml.knowledge-distillation
+        confidence: 0.85
+        provenance: llm
+        rationale: The TKDE 2024 paper distills an ensemble of teachers into one model
+      - topicId: ai.nlp
+        confidence: 0.85
+        provenance: llm
+        rationale: One multilingual model
+    impact:
+      - entryId: proj-contextual-targeting-2021
+        metric: mean average precision
+        value: "at least +37%"
+        scope: "relative to the legacy tree-based models; launched in the Yahoo DSP"
+        provenance: derived
+      - entryId: proj-contextual-targeting-2021
+        metric: languages covered
+        value: "5"
+        scope: "one multilingual model"
+        provenance: derived
 
   # --- Verizon Media SCP ---
   - entryId: work-verizon-scp-2018
@@ -355,6 +451,12 @@ annotations:
         confidence: 0.80
         provenance: llm
         rationale: NVIDIA Triton Server production deployment
+    impact:
+      - entryId: proj-dl-multilabel-2020
+        metric: classification metrics
+        value: "+10%"
+        scope: over the production baseline
+        provenance: derived
 
   - entryId: proj-few-shot-classification-2021
     topics:
@@ -379,6 +481,12 @@ annotations:
         confidence: 0.85
         provenance: llm
         rationale: BERT and T5 models
+    impact:
+      - entryId: proj-clickbait-classifier-2019
+        metric: F1
+        value: "over +5%"
+        scope: over the production classifier
+        provenance: derived
 
   - entryId: proj-hierarchical-transfer-learning-2018
     topics:
@@ -657,7 +765,7 @@ annotations:
       - topicId: ai.llm
         confidence: 0.85
         provenance: llm
-        rationale: Text generation for images implies generative AI
+        rationale: Adds text to images made by a generative model
         primary: true
       - topicId: research.patents
         confidence: 1.0
@@ -860,12 +968,12 @@ annotations:
       - topicId: systems.high-availability
         confidence: 0.90
         provenance: llm
-        rationale: HA service for JOnAS, included in Bull SAS commercial version
+        rationale: "HA service for the JOnAS application server, maintained by Bull SAS; available since v.4.8"
         primary: true
       - topicId: systems.middleware
         confidence: 0.85
         provenance: llm
-        rationale: EU Framework Programme middleware project
+        rationale: Service of a J2EE application server
 
   - entryId: proj-autonomic-2004
     topics:
@@ -1111,7 +1219,7 @@ annotations:
         provenance: llm
         rationale: MLSys 2025 — systems for machine learning, covering ML infrastructure and optimization
         primary: true
-      - topicId: distributed-systems
+      - topicId: systems
         confidence: 0.75
         provenance: llm
         rationale: ML systems conference with strong distributed and scalable systems track
@@ -1353,7 +1461,7 @@ relationships:
   - sourceId: proj-hierarchical-transfer-learning-2018
     targetId: proj-contextual-targeting-2021
     type: relates-to
-    description: HTL strategy for multi-label classification was the foundational technique adapted for Ads contextual targeting
+    description: Experience in hierarchical multi-label classification carried over to Ads contextual targeting
     provenance: llm
     confidence: 0.90
 
@@ -1404,7 +1512,7 @@ relationships:
   - sourceId: proj-dataset-quality-2024
     targetId: proj-entity-reconciliation-training-2023
     type: relates-to
-    description: LLM-based dataset quality improvement validated and enhanced labeling accuracy of training datasets
+    description: LLM-based dataset quality improvement validated and enhanced the labels of the dev and test datasets
     provenance: llm
     confidence: 0.90
 
@@ -1461,6 +1569,35 @@ relationships:
     provenance: llm
     confidence: 0.80
 
+  # Agent projects
+  - sourceId: proj-self-improving-agents-2026
+    targetId: proj-knotica-2026
+    type: relates-to
+    description: Both improve an agent against a measured score, one its harness and the other its prompts
+    provenance: llm
+    confidence: 0.85
+
+  - sourceId: proj-sandbook-2026
+    targetId: proj-knotica-2026
+    type: relates-to
+    description: Both keep long-lived knowledge for agents in readable pages, served over MCP
+    provenance: llm
+    confidence: 0.80
+
+  - sourceId: work-independent-projects-2025
+    targetId: work-independent-advisor-2025
+    type: relates-to
+    description: The agent projects run beside the advisory work on agentic AI
+    provenance: llm
+    confidence: 0.85
+
+  - sourceId: patent-webpage-classification-2024
+    targetId: pub-ensemble-distillation-2024
+    type: relates-to
+    description: The inventors of the patent are the authors of the paper, on the same classification problem
+    provenance: llm
+    confidence: 0.85
+
 temporalRelevance:
   # Career phase: Distributed Systems era
   - topicId: systems.transactions
@@ -1485,14 +1622,14 @@ temporalRelevance:
 
   # Career phase: ML/AI transition
   - topicId: ai.ml.classification
-    period: "2017-present"
+    period: "2017-2022"
     weight: 0.95
     note: Primary focus after transition to ML/AI
 
   - topicId: ai.deep-learning
-    period: "2018-present"
+    period: "2018-2024"
     weight: 0.90
-    note: Transformer-based work began in 2018
+    note: LSTM and GRU models in 2018, transformers from 2019
 
   - topicId: ai.ml.transfer-learning
     period: "2018-2022"
@@ -1505,20 +1642,20 @@ temporalRelevance:
     note: Primary focus during KGS years
 
   - topicId: ai.ml.knowledge-distillation
-    period: "2020-2022"
+    period: "2021-2022"
     weight: 0.85
-    note: Applied during SCP and Mail roles
+    note: Applied in the Ads and Mail roles
 
   - topicId: engineering.mlops
-    period: "2020-present"
+    period: "2020-2024"
     weight: 0.80
-    note: Growing focus on model deployment and serving
+    note: Model serving at Yahoo, on Triton and Ray Serve
 
   # Career phase: Current/Future
   - topicId: ai.agentic
     period: "2025-present"
     weight: 1.0
-    note: Current primary focus as independent advisor
+    note: Current primary focus, in personal projects and as independent advisor
 
   - topicId: ai.llm
     period: "2023-present"
@@ -1536,8 +1673,9 @@ skillProficiency:
     level: expert
     provenance: llm
     evidence: >-
-      7+ years of multi-label classification across SVM, LSTM, BERT, T5.
-      Published at ACL 2019 ({citations:pub-htl-acl-2019} citations) and SIGKDD 2022. Patent granted.
+      Classification work from 2017 to 2022 with SVMs, LSTMs, BERT and T5.
+      Published at ACL 2019 ({citations:pub-htl-acl-2019} citations), SIGKDD 2022 and IEEE TKDE 2024.
+      Patent granted.
 
   - topicId: ai.ml.entity-matching
     level: expert
@@ -1559,15 +1697,16 @@ skillProficiency:
     level: advanced
     provenance: llm
     evidence: >-
-      Teacher/Student framework for Kamino project. Student models doubled
-      deployable categories while improving performance 3-5%.
+      Teacher/Student framework for Kamino project. Student models more than
+      doubled the deployable categories and improved existing ones by 3.1-5.9%.
+      Ensemble distillation published in IEEE TKDE 2024.
 
   - topicId: ai.ml.transfer-learning
     level: expert
     provenance: llm
     evidence: >-
       Novel hierarchical transfer learning strategy published at ACL 2019
-      ({citations:pub-htl-acl-2019} citations). Applied across multiple production systems.
+      ({citations:pub-htl-acl-2019} citations). 
 
   - topicId: ai.nlp
     level: advanced
@@ -1580,8 +1719,9 @@ skillProficiency:
     level: advanced
     provenance: llm
     evidence: >-
-      Llama 2 for generative entity matching. Extensive coursework and
-      certifications in LLM fundamentals and applications.
+      Llama 2 for generative entity matching at Yahoo. Prompt optimization with
+      DSPy against an evaluation score in Knotica. Agent evaluation on
+      tau2-bench with held-out tasks.
 
   - topicId: ai.agentic
     level: advanced

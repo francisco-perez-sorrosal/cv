@@ -5,22 +5,26 @@ personal_info:
   phone: ""
   url: https://fps-cv.wasmer.app/
   summary: >-
-    I am a reliable, goal-oriented, and detail-focused AI Engineer with
-    extensive experience in software engineering and research across industry
-    and academic settings, specializing in agentic AI, machine learning, and
-    distributed systems. I am particularly drawn to AI-native companies or
-    companies that want to introduce AI into their core processes. As a
-    Software Engineer, I design, develop, and ensure the maintainability of
-    robust and scalable big data applications, whether on-prem or cloud,
-    always prioritizing high availability, scalability, performance, and
-    reliability. As a Research Engineer, I am curious and love exploring and
-    implementing cutting-edge technologies, especially in AI/ML, to tackle
-    complex challenges and foster innovation. I take initiative and lead
-    efforts with a strategic approach when needed, or collaborate as a
-    communicative, supportive, and empathetic team player to achieve shared
-    goals. I thrive in open, dynamic, multidisciplinary environments,
-    integrating visionary and practical insights to deliver impactful results
-    while empowering others and fostering collaboration.
+    I am a reliable, goal-oriented and detail-focused research engineer who
+    takes agentic AI, machine learning and distributed systems from paper to
+    production. Today I build the harnesses, memory and evaluation that make
+    AI agents dependable, and I advise early-stage startups on AI strategy.
+    Before that I spent twelve years at Yahoo, training and distilling
+    language models for the Knowledge Graph, Mail and Ads, and making Apache
+    Omid, a transaction manager for HBase, highly available and scalable. As
+    a research engineer, I am curious and love exploring cutting-edge
+    technologies and putting them to work on complex problems. As a software
+    engineer, I design and build robust, maintainable applications, on-prem
+    or in the cloud, always with availability, scalability, performance and
+    reliability in mind. I take initiative and lead with a strategic
+    approach when needed, and I am just as happy as a communicative,
+    supportive and empathetic team player. I thrive in open, dynamic,
+    multidisciplinary environments, where I combine vision with practical
+    insight, empower others and foster collaboration. I hold a Ph.D. in
+    computer science and two US patents, and I have published 11 papers, at
+    venues that include ACL, SIGKDD, IEEE TKDE and USENIX FAST. I am
+    particularly drawn to AI-native companies and to companies that want to
+    bring AI into their core processes.
   location:
     address: ""
     city: San Francisco
@@ -152,7 +156,10 @@ work:
     position: Strategic Advisor on AI
     start_date: "2025"
     end_date: ""
-    summary: Deep-dive research of multi-agent systems, LLM orchestration, and autonomous reasoning frameworks.
+    summary: >-
+      Advises early-stage startups on AI strategy, model selection and agent
+      architecture, backed by deep-dive research of multi-agent systems, LLM
+      orchestration, and autonomous reasoning frameworks.
     roles:
       - Agentic AI
       - LLM Apps
@@ -166,7 +173,9 @@ work:
         (Eni6ma, Wasmer) on AI strategy, model selection, and production
         requirements; advised on Agentic AI integration patterns and AI
         architecture design.
-      - "Continuous Learning: maintained cutting-edge expertise in rapidly evolving field."
+      - >-
+        Continuous Learning: maintained cutting-edge expertise in a rapidly
+        evolving field through courses, conferences and personal projects.
     projects: []
 
   - id: work-independent-projects-2025
@@ -318,7 +327,7 @@ work:
         highlights: []
         achievements:
           - >-
-            Trained and optimized a unified, type-agnostic LM model for entity
+            Trained and optimized a unified, type-agnostic language model for entity
             matching/reconciliation, replacing tens of type-specific production
             models and simplifying the maintenance of the reconciliation stage
             in the Knowledge Graph.
@@ -346,7 +355,7 @@ work:
           complementary sources that accurately reflect user search behavior.
         description: >-
           Developed an automated pipeline for training entity reconciliation
-          models for YK, from data curation to inference testing.
+          models for Yahoo Knowledge, from data curation to inference testing.
         highlights: []
         achievements:
           - >-
@@ -422,10 +431,11 @@ work:
         highlights: []
         achievements:
           - >-
-            The resulting student models for an expanded taxonomy, more than
+            The resulting student models cover an expanded taxonomy, more than
             doubling the number of deployable categories in the taxonomy while
             improving performance on existing categories in production by
             3.1-5.9%.
+          - Launched the student models in Yahoo Mail.
         keywords:
           - Knowledge Distillation
           - HuggingFace Transformers
@@ -468,14 +478,14 @@ work:
         highlights: []
         achievements:
           - >-
-            Led the discussions on the Model Development subgroup, although
-            participated actively in the remaining three (Data Management,
-            Model Management, and Model Serving).
+            Led the discussions of the Model Development subgroup and took an
+            active part in the other three (Data Management, Model Management,
+            and Model Serving).
           - >-
-            Delivered a set of recommendations (prioritized and categorized in
-            topics) and tasks to do (internal processes, external relations,
-            tools, etc.) to guarantee that ML/DL practitioners could work with
-            less friction in the new cloud environments.
+            Delivered prioritized recommendations and tasks on internal
+            processes, external relations and tools, so that ML/DL
+            practitioners could work with less friction in the new cloud
+            environments.
         keywords:
           - MLOps
           - Cloud Migration
@@ -522,11 +532,19 @@ work:
         highlights: []
         achievements:
           - >-
-            Helped the Ads team to develop a pipeline for training models for
-            the task at hand.
+            Built, with the Ads team, a pipeline to train the models for
+            category-based contextual targeting.
+          - >-
+            Launched the models in Yahoo's demand-side platform (DSP) for web
+            pages in five languages, with at least 37% better mean average
+            precision than the legacy tree-based models and a significant
+            increase in ad revenue.
           - >-
             Paper published: 'Multilingual taxonomic web page classification
             for contextual targeting at Yahoo' (ACM SIGKDD 2022, {citations:pub-multilingual-taxonomic-2022} Citations).
+          - >-
+            Paper published: 'Multilingual Taxonomic Web Page Categorization
+            Through Ensemble Knowledge Distillation' (IEEE TKDE 2024, {citations:pub-ensemble-distillation-2024} Citations).
         keywords:
           - Contextual Targeting
           - Multi-label Classification
@@ -874,10 +892,11 @@ work:
         start_date: "2012"
         end_date: "2012"
         description: >-
-          High Scalable Big-Data Backend Platform for web and social content
+          Highly scalable big-data backend platform for web and social content
           ingestion and aggregation. Contributed to the architectural
-          definition of the platform. Did coordination over multiple teams.
-          Defined the REST API for allowing clients to access/use the backend.
+          definition of the platform. Coordinated multiple teams.
+          Defined the REST API
+          that gives clients access to the backend.
         keywords:
           - Big Data
           - Content Aggregation
@@ -961,7 +980,7 @@ work:
         start_date: "2006"
         end_date: "2007"
         description: >-
-          Did the integration of self-configuration and self-repair properties of
+          Integrated the self-configuration and self-repair properties of
           autonomic computing in the core of a cloud platform at INRIA (France).
         keywords:
           - Autonomic Computing
@@ -975,7 +994,7 @@ work:
         start_date: "2006"
         end_date: "2009"
         description: >-
-          Community of Madrid (S-0505/TIC/000285). Developed a high-available
+          Community of Madrid (S-0505/TIC/000285). Developed a highly available
           and scalable service for the JOnAS J(2)EE application server. It
           provided high availability for critical applications deployed in
           application server clusters, scaling-out the cluster when
@@ -994,14 +1013,13 @@ work:
         start_date: "2005"
         end_date: "2007"
         description: >-
-          5th European Framework Programme (IST-2001-37126). Developed a
-          high-available service for the JOnAS application server maintained
+          EUREKA/ITEA project (Label 04025). Developed a highly available service for the JOnAS application server maintained
           by Bull SAS (France). Available since v.4.8. LoC Java (JOnAS)
           ≈ 150,000.
         keywords:
           - High Availability
           - JOnAS
-          - EU Framework Programme
+          - EUREKA/ITEA
         roles:
           - Software Engineer
 
@@ -1027,12 +1045,13 @@ work:
         start_date: "2002"
         end_date: "2005"
         description: >-
-          EUREKA/ITEA project (Label 04025). Implemented a transactional-aware
+          5th European Framework Programme (IST-2001-37126). Implemented a transactional-aware
           replication architecture for stateful EJBs for JBoss. LoC Java
           ≈ 10,600. Open-sourced the implementation of the Activity Service
           specification to add advanced transactions models to J2EE. LoC Java
           ≈ 10,000.
         keywords:
+          - EU Framework Programme
           - EJB
           - JBoss
           - Replication
@@ -1150,7 +1169,11 @@ patents:
     date: "2026"
     status: granted
     url: https://patents.google.com/patent/US12561867B2/en
-    inventors: []
+    inventors:
+      - Francisco Perez-Sorrosal
+      - Bhavin Jawade
+      - Erfan Eshratifar
+      - Joao Vitor Baldini Soares
 
   - id: patent-webpage-classification-2024
     number: "12,724,835"
@@ -1158,7 +1181,14 @@ patents:
     date: "2026"
     status: granted
     url: https://patents.google.com/patent/US12724835B2/en
-    inventors: []
+    inventors:
+      - Eric Ye
+      - Xiao Bai
+      - Neil O'Hare
+      - Eliyar Asgarieh
+      - Kapil Thadani
+      - Francisco Perez-Sorrosal
+      - Sujyothi Adiga
 
 publications:
   - id: pub-ensemble-distillation-2024
@@ -1167,77 +1197,142 @@ publications:
     release_date: "2024"
     url: https://doi.org/10.1109/TKDE.2024.3406368
     citations: 3
-    authors: []
+    authors:
+      - Eric Ye
+      - Xiao Bai
+      - Neil O'Hare
+      - Eliyar Asgarieh
+      - Kapil Thadani
+      - Francisco Perez-Sorrosal
+      - Sujyothi Adiga
 
   - id: pub-multilingual-taxonomic-2022
     name: Multilingual taxonomic web page classification for contextual targeting at Yahoo
     publisher: ACM SIGKDD 2022
     release_date: "2022"
+    url: https://doi.org/10.1145/3534678.3539189
     citations: 10
-    authors: []
+    authors:
+      - Eric Ye
+      - Xiao Bai
+      - Neil O'Hare
+      - Eliyar Asgarieh
+      - Kapil Thadani
+      - Francisco Perez-Sorrosal
+      - Sujyothi Adiga
 
   - id: pub-omid-reloaded-2017
     name: "Omid, reloaded: scalable and Highly-Available transaction processing"
     publisher: USENIX FAST 2017
     release_date: "2017"
+    url: https://www.usenix.org/conference/fast17/technical-sessions/presentation/shacham
     citations: 24
-    authors: []
+    authors:
+      - Ohad Shacham
+      - Francisco Perez-Sorrosal
+      - Edward Bortnikov
+      - Eshcar Hillel
+      - Idit Keidar
+      - Ivan Kelly
+      - Matthieu Morel
+      - Sameer Paranjpye
 
   - id: pub-elastic-si-cache-2011
     name: "Elastic SI-Cache: Consistent and Scalable Caching in Multi-Tier Architectures"
     publisher: VLDB Journal 2011
     release_date: "2011"
+    url: https://doi.org/10.1007/s00778-011-0228-8
     citations: 45
-    authors: []
+    authors:
+      - Francisco Perez-Sorrosal
+      - Marta Patiño-Martínez
+      - Ricardo Jiménez-Peris
+      - Bettina Kemme
 
   - id: pub-scalability-jonas-2010
     name: "Scalability Evaluation of the Replication Support of JOnAS, an Industrial J2EE Application Server"
     publisher: EDCC Conf. 2010
     release_date: "2010"
+    url: https://doi.org/10.1109/EDCC.2010.16
     citations: 9
-    authors: []
+    authors:
+      - Alberto Paz
+      - Francisco Perez-Sorrosal
+      - Marta Patiño-Martínez
+      - Ricardo Jiménez-Peris
 
   - id: pub-architectural-patterns-2009
     name: A System of Architectural Patterns for Scalable, Consistent and Highly Available Multi-tier Service-Oriented Infrastructures
     publisher: Architecting Dependable Systems VI, Springer 2009
     release_date: "2009"
+    url: https://doi.org/10.1007/978-3-642-10248-6_1
     citations: 16
-    authors: []
+    authors:
+      - Ricardo Jiménez-Peris
+      - Marta Patiño-Martínez
+      - Bettina Kemme
+      - Francisco Perez-Sorrosal
+      - Damián Serrano
 
   - id: pub-cache-replication-2007
     name: Consistent and Scalable Cache Replication for Multi-tier J2EE Applications
     publisher: ACM/IFIP/USENIX Middleware Conf. 2007
     release_date: "2007"
+    url: https://doi.org/10.1007/978-3-540-76778-7_17
     citations: 46
-    authors: []
+    authors:
+      - Francisco Perez-Sorrosal
+      - Marta Patiño-Martínez
+      - Ricardo Jiménez-Peris
+      - Bettina Kemme
 
   - id: pub-ws-replication-2006
     name: "WS-Replication: A Framework for Highly Available Web Services"
     publisher: ACM WWW Conf. 2006
     release_date: "2006"
+    url: https://doi.org/10.1145/1135777.1135831
     citations: 211
-    authors: []
+    authors:
+      - Jorge Salas
+      - Francisco Perez-Sorrosal
+      - Marta Patiño-Martínez
+      - Ricardo Jiménez-Peris
 
   - id: pub-ha-long-running-2006
     name: Highly Available Long Running Transactions and Activities for J2EE Applications
     publisher: IEEE ICDCS Conf. 2006
     release_date: "2006"
+    url: https://doi.org/10.1109/ICDCS.2006.47
     citations: 32
-    authors: []
+    authors:
+      - Francisco Perez-Sorrosal
+      - Marta Patiño-Martínez
+      - Ricardo Jiménez-Peris
+      - J. Vuckovic
 
   - id: pub-zenflow-2005
     name: "ZenFlow: A Visual Web Service Composition Tool for BPEL4WS"
     publisher: IEEE VL/HCC Conf. 2005
     release_date: "2005"
+    url: https://doi.org/10.1109/VLHCC.2005.74
     citations: 48
-    authors: []
+    authors:
+      - A. Martinez
+      - Marta Patiño-Martínez
+      - Ricardo Jiménez-Peris
+      - Francisco Perez-Sorrosal
 
   - id: pub-htl-acl-2019
     name: Hierarchical transfer learning for multi-label text classification
     publisher: ACL 2019
     release_date: "2019"
+    url: https://aclanthology.org/P19-1633/
     citations: 185
-    authors: []
+    authors:
+      - Siddhartha Banerjee
+      - Cem Akkaya
+      - Francisco Perez-Sorrosal
+      - Kostas Tsioutsiouliklis
 
 education:
   - id: edu-upm-phd
@@ -1312,6 +1407,10 @@ skills:
           - NLP
           - Multi-label Classification
           - Knowledge Graphs
+          - Knowledge Distillation
+          - Fine-tuning
+          - Entity Matching
+          - Few-shot Learning
       - name: Data
         keywords:
           - Pandas
@@ -1400,12 +1499,12 @@ certificates:
     name: "Model Context Protocol: Advanced Topics"
     date: "2025"
     institution_id: inst-anthropic-edu
-    url: http://verify.skilljar.com/c/d7e2d2xp2hu9
+    url: https://verify.skilljar.com/c/d7e2d2xp2hu9
   - id: cert-mcp-intro-2025
     name: Introduction to Model Context Protocol
     date: "2025"
     institution_id: inst-anthropic-edu
-    url: http://verify.skilljar.com/c/aaofdzhtwit2
+    url: https://verify.skilljar.com/c/aaofdzhtwit2
   - id: cert-claude-code-action-2025
     name: Claude Code in Action
     date: "2025"
@@ -1459,7 +1558,7 @@ certificates:
     name: Multi AI Agent Systems with CrewAI
     date: "2024"
     institution_id: inst-deeplearning-ai
-    url: https://www.linkedin.com/in/fperezsorrosal/overlay/1733693789455/single-media-viewer/
+    url: https://www.linkedin.com/in/fperezsorrosal/overlay/Certifications/674484747/treasury/?profileId=ACoAAAEjs6gBaZfCe8k7tZ6jAa620izZD8-Q0n0
   - id: cert-kg-rag-2024
     name: Knowledge Graphs for RAG
     date: "2024"
@@ -1519,7 +1618,7 @@ certificates:
     institution_id: inst-the-forem
     format: Remote
   - id: cert-fsdl-2022
-    name: Full Stack Deep Learning 22'Edition
+    name: Full Stack Deep Learning, 2022 Edition
     date: "2022"
     institution_id: inst-fsdl
     url: https://fullstackdeeplearning.com/course/2022/
@@ -1529,7 +1628,7 @@ certificates:
     institution_id: inst-coursera-dlai-stanford
     url: https://www.coursera.org/account/accomplishments/specialization/certificate/KREGWAZ87SQN
   - id: cert-fsdl-2021
-    name: Full Stack Deep Learning 21'Edition
+    name: Full Stack Deep Learning, 2021 Edition
     date: "2021"
     institution_id: inst-fsdl
     url: https://fullstackdeeplearning.com/spring2021/
@@ -1619,13 +1718,13 @@ conferences:
   # Conference reviewer roles (year-only; specific dates not available)
   - { id: review-srds-2008, name: IEEE International Symposium on Reliable Distributed Systems (SRDS), start_date: "2008", end_date: "2008", role: reviewer }
   - { id: review-srds-2009, name: IEEE International Symposium on Reliable Distributed Systems (SRDS), start_date: "2009", end_date: "2009", role: reviewer }
-  - { id: review-icdcs-2009, name: IEEE International Conference in Distributed Computing Systems (ICDCS), start_date: "2009", end_date: "2009", role: reviewer }
-  - { id: review-europar-2007, name: International Conference on Parallel and Distributed Computing (Europar), start_date: "2007", end_date: "2007", role: reviewer }
-  - { id: review-europar-2010, name: International Conference on Parallel and Distributed Computing (Europar), start_date: "2010", end_date: "2010", role: reviewer }
+  - { id: review-icdcs-2009, name: IEEE International Conference on Distributed Computing Systems (ICDCS), start_date: "2009", end_date: "2009", role: reviewer }
+  - { id: review-europar-2007, name: International Conference on Parallel and Distributed Computing (Euro-Par), start_date: "2007", end_date: "2007", role: reviewer }
+  - { id: review-europar-2010, name: International Conference on Parallel and Distributed Computing (Euro-Par), start_date: "2010", end_date: "2010", role: reviewer }
   - { id: review-sac-2008, name: ACM Symposium on Applied Computing (SAC), start_date: "2008", end_date: "2008", role: reviewer }
   - { id: review-sac-2010, name: ACM Symposium on Applied Computing (SAC), start_date: "2010", end_date: "2010", role: reviewer }
   - { id: review-icsoc-2009, name: International Conference on Service-Oriented Computing (ICSOC), start_date: "2009", end_date: "2009", role: reviewer }
-  - { id: review-damap-2009, name: "EDBTs International Workshop on Data Management in Peer-to-peer Systems (DAMAP)", start_date: "2009", end_date: "2009", role: reviewer }
+  - { id: review-damap-2009, name: "EDBT International Workshop on Data Management in Peer-to-peer Systems (DAMAP)", start_date: "2009", end_date: "2009", role: reviewer }
   - { id: review-adsn-2010, name: International Workshop on Assurance in Distributed Systems and Networks (ADSN), start_date: "2010", end_date: "2010", role: reviewer }
 
 memberships:
@@ -1653,9 +1752,8 @@ projects:
   - id: proj-mdbook-bib
     name: mdbook-bib
     description: >-
-      Rust-based bibliography management plugin for mdBook (official Rust
-      documentation system). Active maintenance and community engagement
-      with significant adoption.
+      Bibliography plugin, written in Rust, for mdBook, the tool that builds
+      the official Rust books. More than 16,000 downloads on crates.io.
     url: https://crates.io/crates/mdbook-bib
     keywords:
       - Rust
@@ -1685,21 +1783,22 @@ leadership:
           Presented research findings at both international and national
           conferences, effectively communicating complex ideas to diverse
           audiences. Delivered project updates in internal meetings within
-          corporate environments. Authored 10+ peer-reviewed publications
-          with extensive citations.
+          corporate environments. Authored 11 publications, among them
+          WS-Replication (WWW 2006, {citations:pub-ws-replication-2006} citations) and hierarchical transfer
+          learning (ACL 2019, {citations:pub-htl-acl-2019} citations).
   - name: Professional Service
     items:
       - label: Open Source & Review
         description: >-
-          Committer and maintainer for Apache Omid, a high-performant and
-          scalable Transaction Manager for HBase; conference reviewer for
-          7+ international academic conferences; active open-source maintainer
+          Committer and maintainer for Apache Omid, a high-performance and
+          scalable transaction manager for HBase; reviewer for seven
+          international conferences and workshops; active open-source maintainer
           of mdbook-bib (Rust-based bibliography management tool).
 
 interests:
   - name: Cognitive Sciences & Interdisciplinary
     description: >-
-      Beyond my core professional focus, but some way related to it, I have a
+      Beyond my core professional focus, but in some way related to it, I have a
       strong interest in the intersection of fields such as neuroscience,
       psychology, decision-making, cognitive sciences, learning techniques,
       behavioral economics, and philosophy, as they offer valuable insights
@@ -1730,5 +1829,5 @@ interests:
 
 meta:
   version: "1.0.0"
-  last_modified: "2026-02-13"
+  last_modified: "2026-12-29"
   canonical: https://github.com/francisco-perez-sorrosal/cv/releases/latest/download/FranciscoPerezSorrosal_CV.pdf

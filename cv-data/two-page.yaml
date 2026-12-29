@@ -28,6 +28,7 @@ emphasis:
     - Llama 2
     - more than doubling the number of deployable categories
     - without crawling their content
+    - significant increase in ad revenue
     - NVIDIA's Triton Server
     - Apache Software Foundation
   italic:
@@ -71,6 +72,8 @@ experience:
     statements:
       - from: proj-contextual-targeting-2021
         begins: We proposed and implemented
+      - from: proj-contextual-targeting-2021
+        begins: Launched the models in Yahoo's demand-side platform
   - role: work-verizon-scp-2018
     statements:
       - from: proj-dl-multilabel-2020
@@ -98,11 +101,11 @@ earlier:
   - role: work-lumata-2011
     statement:
       from: proj-giddra-sony-2012
-      begins: High Scalable Big-Data
+      begins: Highly scalable big-data
   - role: work-upm-research-2003
     statement:
       from: proj-high-perf-distributed-2006
-      begins: Developed a high-available
+      begins: Developed a highly available
 
 patents:
 - patent-text-content-images-2025
