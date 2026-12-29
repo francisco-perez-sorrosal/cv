@@ -6,6 +6,7 @@ The single source of truth for Francisco Perez-Sorrosal's CV content. YAML data,
 
 - `cv-data/resume.yaml` — structured CV content (experience, education, skills, publications, patents, etc.)
 - `cv-data/resume-semantics.yaml` — semantic overlay (topics, relationships, annotations)
+- `cv-data/two-page.yaml` — what the two-page CV says, picked from `resume.yaml`
 - `schemas/` — JSON Schema for validation; mirrored from [`cv-forge`](https://github.com/francisco-perez-sorrosal/cv-forge)
 - `.github/workflows/` — CI validation and tag-triggered publishing
 
@@ -26,9 +27,10 @@ The CI workflow validates automatically; if checks pass, merge and proceed to Pu
 # Install check-jsonschema (standalone CLI)
 pip install check-jsonschema
 
-# Validate both files
+# Validate the files
 check-jsonschema --schemafile schemas/resume.schema.json cv-data/resume.yaml
 check-jsonschema --schemafile schemas/semantics.schema.json cv-data/resume-semantics.yaml
+check-jsonschema --schemafile schemas/two-page.schema.json cv-data/two-page.yaml
 ```
 
 All green? Ready to PR.
@@ -45,7 +47,7 @@ git push origin 2026.09.13
 The workflow automatically:
 
 - Renders the CV in all formats (PDF, LaTeX, Typst, Markdown, HTML)
-- Publishes eight assets to the GitHub Release
+- Publishes nine assets to the GitHub Release
 - Deploys the HTML to the [live CV site](https://fps-cv.wasmer.app)
 - Creates a `release.json` manifest (consumed by the MCP server)
 
@@ -66,7 +68,7 @@ Or via the GitHub Actions UI:
 3. Enter the tag in the `tag` input
 4. Click "Run workflow"
 
-This regenerates all eight release assets and redeploys the site, keeping the same version number. Assets at `releases/latest/download/` are updated in place (overwritten).
+This regenerates all nine release assets and redeploys the site, keeping the same version number. Assets at `releases/latest/download/` are updated in place (overwritten).
 
 ### Schema Updates
 
@@ -77,6 +79,7 @@ The JSON schemas in `schemas/` are mirrored from `cv-forge`. When `cv-forge` rel
    ```bash
    curl -s https://raw.githubusercontent.com/francisco-perez-sorrosal/cv-forge/v1/schemas/resume.schema.json > schemas/resume.schema.json
    curl -s https://raw.githubusercontent.com/francisco-perez-sorrosal/cv-forge/v1/schemas/semantics.schema.json > schemas/semantics.schema.json
+   curl -s https://raw.githubusercontent.com/francisco-perez-sorrosal/cv-forge/v1/schemas/two-page.schema.json > schemas/two-page.schema.json
    git add schemas/
    git commit -m "chore: sync schemas from cv-forge v1"
    git push
@@ -93,6 +96,7 @@ The JSON schemas in `schemas/` are mirrored from `cv-forge`. When `cv-forge` rel
 
 ### As documents
 
+- **Two-page PDF**: `FranciscoPerezSorrosal_CV_2pages.pdf`
 - **PDF**: `FranciscoPerezSorrosal_CV.pdf`
 - **HTML** (interactive): `FranciscoPerezSorrosal_CV.html`, also served at the [live CV site](https://fps-cv.wasmer.app)
 - **LaTeX** (moderncv): `FranciscoPerezSorrosal_CV.tex`

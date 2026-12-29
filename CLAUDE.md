@@ -8,7 +8,8 @@ This repository is the single source of truth for Francisco Perez-Sorrosal's CV 
 
 - `cv-data/resume.yaml` — the primary CV data (experience, education, skills, patents, publications, languages)
 - `cv-data/resume-semantics.yaml` — semantic overlay (topics, relationships, cross-entry annotations)
-- `schemas/` — JSON Schema files (`resume.schema.json`, `semantics.schema.json`) mirrored from `cv-forge@v1`
+- `cv-data/two-page.yaml` — what the two-page CV says: picks from `resume.yaml` by id and opening words, plus its summary
+- `schemas/` — JSON Schema files (`resume.schema.json`, `semantics.schema.json`, `two-page.schema.json`) mirrored from `cv-forge@v1`
 
 ## Editing Conventions
 
@@ -22,6 +23,10 @@ This repository is the single source of truth for Francisco Perez-Sorrosal's CV 
 
 **Semantic overlay references** — every `entry_id` in `resume-semantics.yaml` must name an actual entry in `resume.yaml`. Edit both files together when removing an entry.
 
+**Two-page CV picks** — `two-page.yaml` names statements by their opening words. After rewording or removing one in `resume.yaml`, run `cv-forge validate`: it lists every pick that no longer matches.
+
+**Job-specific CVs are private** — a CV tailored to one job offer never enters this public repository.
+
 ## Validation
 
 Validate before every PR:
@@ -29,6 +34,7 @@ Validate before every PR:
 ```bash
 check-jsonschema --schemafile schemas/resume.schema.json cv-data/resume.yaml
 check-jsonschema --schemafile schemas/semantics.schema.json cv-data/resume-semantics.yaml
+check-jsonschema --schemafile schemas/two-page.schema.json cv-data/two-page.yaml
 ```
 
 The CI workflow runs these checks automatically; local validation catches issues faster.

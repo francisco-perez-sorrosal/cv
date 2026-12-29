@@ -1,0 +1,172 @@
+# The two-page CV: what it says and in which order.
+#
+# Nothing here restates the resume. A statement is named by the entry that
+# holds it and its opening words; `cv-forge validate` reports any pick that no
+# longer matches resume.yaml. The summary is the one text written for this page.
+
+summary: >-
+  Reliable, goal-oriented and detail-focused research engineer who takes AI
+  from paper to production. Now building the harnesses, memory and evaluation
+  that make agents dependable. Before that, twelve years at Yahoo training,
+  distilling and serving language models for the Knowledge Graph, Mail and Ads,
+  and making Apache Omid scale. Ph.D. in computer science, 11 papers, two US
+  patents.
+
+# Bold is for results and strengths; italics say what a project is.
+# Percentages are bold everywhere.
+emphasis:
+  bold:
+    - from paper to production
+    - harnesses, memory and evaluation
+    - 11 papers, two US patents
+    - early-stage startups
+    - more than 100 reusable skills
+    - sealed held-out tasks and pre-registered statistical tests
+    - Proposed a fix to SIA
+    - replacing tens of type-specific production models
+    - reduce the number of models maintained in production
+    - Llama 2
+    - more than doubling the number of deployable categories
+    - without crawling their content
+    - NVIDIA's Triton Server
+    - Apache Software Foundation
+  italic:
+    - personal software factory
+    - memory system for AI agents
+    - self-improving LLM wiki
+    - one agent rewrites another agent's harness
+
+experience:
+  - role: work-independent-advisor-2025
+    statements:
+      - from: work-independent-advisor-2025
+        begins: Provided technical guidance
+  - role: work-independent-projects-2025
+    projects:
+      - proj-praxion-2025
+      - proj-sandbook-2026
+      - proj-knotica-2026
+      - proj-self-improving-agents-2026
+  - role: work-yahoo-kgs-2023
+    statements:
+      - from: proj-entity-reconciliation-training-2023
+        begins: Trained and optimized a unified
+      - from: proj-entity-reconciliation-training-2023
+        begins: Fine-tuned transformer-based
+      - from: proj-entity-reconciliation-training-2023
+        begins: Metric improvements
+      - from: proj-entity-reconciliation-pipeline-2023
+        begins: Devised a solution
+      - from: proj-entity-reconciliation-training-2023
+        begins: Reduced model size
+      - from: proj-dataset-quality-2024
+        begins: Implemented a generative
+  - role: work-yahoo-mail-2022
+    statements:
+      - from: proj-kamino-mail-classification-2022
+        begins: Developed a deep learning pipeline
+      - from: proj-kamino-mail-classification-2022
+        begins: The resulting student models
+  - role: work-yahoo-ads-2021
+    statements:
+      - from: proj-contextual-targeting-2021
+        begins: We proposed and implemented
+  - role: work-verizon-scp-2018
+    statements:
+      - from: proj-dl-multilabel-2020
+        begins: Trained new models
+        named: true
+      - from: proj-dl-multilabel-2020
+        begins: Developed a serving pipeline
+      - from: proj-clickbait-classifier-2019
+        begins: Improved F1 metric
+        named: true
+
+earlier:
+  - role: work-yahoo-cap-2017
+    statement:
+      from: proj-k8s-make-2017
+      begins: Built k8s-make
+  - role: work-yahoo-sieve-2015
+    statement:
+      from: proj-omid-apache-2016
+      begins: Transferred Omid
+  - role: work-yahoo-labs-2012
+    statement:
+      from: proj-cumulonimbo-2012
+      begins: Added durability guarantees
+  - role: work-lumata-2011
+    statement:
+      from: proj-giddra-sony-2012
+      begins: High Scalable Big-Data
+  - role: work-upm-research-2003
+    statement:
+      from: proj-high-perf-distributed-2006
+      begins: Developed a high-available
+
+patents:
+- patent-text-content-images-2025
+- patent-webpage-classification-2024
+
+publications:
+- pub-ensemble-distillation-2024
+- pub-multilingual-taxonomic-2022
+- pub-htl-acl-2019
+- pub-omid-reloaded-2017
+- pub-ws-replication-2006
+
+skills:
+- label: Coding harnesses
+  keywords:
+  - Claude Code
+  - Codex
+  - Grok Build
+- label: General agents
+  keywords:
+  - Pi
+  - Oh My Pi (OMP)
+  - Grok Bot
+- label: Agent building
+  keywords:
+  - MCP Servers
+  - Agent Skills
+  - Claude Code Plugins
+  - Multi-agent Pipelines
+  - Prompt Optimization (DSPy)
+- label: Agent memory
+  keywords:
+  - Markdown, Vector and Graph Memory
+  - Memory Consolidation
+  - LLM Wikis
+- label: AI/ML
+  keywords:
+  - HuggingFace Transformers
+  - PyTorch
+  - Scikit-learn
+  - Generative AI
+  - NLP
+  - Multi-label Classification
+  - Knowledge Graphs
+- label: Serving and data
+  keywords:
+  - Ray
+  - NVIDIA Triton Server
+  - Model Deployment & Monitoring
+  - Vector Databases
+  - Dask
+- label: Code and systems
+  keywords:
+  - Python
+  - Java
+  - Rust
+  - Go
+  - Distributed Systems
+  - Kubernetes
+  - Docker
+  - AWS
+  - Google Cloud
+
+education:
+- edu-upm-phd
+- edu-upsa-beng
+

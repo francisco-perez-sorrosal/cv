@@ -1,0 +1,202 @@
+{
+  "$defs": {
+    "EarlierRole": {
+      "additionalProperties": false,
+      "description": "An older role, told in one statement.",
+      "properties": {
+        "role": {
+          "title": "Role",
+          "type": "string"
+        },
+        "statement": {
+          "$ref": "#/$defs/Statement"
+        }
+      },
+      "required": [
+        "role",
+        "statement"
+      ],
+      "title": "EarlierRole",
+      "type": "object"
+    },
+    "Emphasis": {
+      "additionalProperties": false,
+      "description": "Phrases to set apart wherever they print. Percentages are always bold.",
+      "properties": {
+        "bold": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Bold",
+          "type": "array"
+        },
+        "italic": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Italic",
+          "type": "array"
+        }
+      },
+      "title": "Emphasis",
+      "type": "object"
+    },
+    "RolePick": {
+      "additionalProperties": false,
+      "description": "A role with either picked statements or whole projects under it.",
+      "properties": {
+        "projects": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Projects",
+          "type": "array"
+        },
+        "role": {
+          "title": "Role",
+          "type": "string"
+        },
+        "statements": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Statement"
+          },
+          "title": "Statements",
+          "type": "array"
+        }
+      },
+      "required": [
+        "role"
+      ],
+      "title": "RolePick",
+      "type": "object"
+    },
+    "SkillLine": {
+      "additionalProperties": false,
+      "description": "A line of skills. Each keyword must be one the resume lists.",
+      "properties": {
+        "keywords": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Keywords",
+          "type": "array"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        }
+      },
+      "required": [
+        "label",
+        "keywords"
+      ],
+      "title": "SkillLine",
+      "type": "object"
+    },
+    "Statement": {
+      "additionalProperties": false,
+      "description": "One sentence, achievement or highlight, named by how it begins.",
+      "properties": {
+        "begins": {
+          "description": "Its opening words, enough to tell it from the entry's others",
+          "minLength": 1,
+          "title": "Begins",
+          "type": "string"
+        },
+        "from": {
+          "description": "Id of the project or role that states it",
+          "title": "From",
+          "type": "string"
+        },
+        "named": {
+          "default": false,
+          "description": "Print the project's name first, for a result that needs it",
+          "title": "Named",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "from",
+        "begins"
+      ],
+      "title": "Statement",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "The content of the two-page CV.",
+  "properties": {
+    "earlier": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/EarlierRole"
+      },
+      "title": "Earlier",
+      "type": "array"
+    },
+    "education": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Education",
+      "type": "array"
+    },
+    "emphasis": {
+      "$ref": "#/$defs/Emphasis",
+      "default": {
+        "bold": [],
+        "italic": []
+      }
+    },
+    "experience": {
+      "items": {
+        "$ref": "#/$defs/RolePick"
+      },
+      "minItems": 1,
+      "title": "Experience",
+      "type": "array"
+    },
+    "patents": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Patents",
+      "type": "array"
+    },
+    "publications": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Publications",
+      "type": "array"
+    },
+    "skills": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/SkillLine"
+      },
+      "title": "Skills",
+      "type": "array"
+    },
+    "summary": {
+      "description": "The opening, written for this document",
+      "title": "Summary",
+      "type": "string"
+    }
+  },
+  "required": [
+    "summary",
+    "experience"
+  ],
+  "title": "TwoPageSpec",
+  "type": "object"
+}

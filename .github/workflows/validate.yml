@@ -42,6 +42,9 @@ jobs:
       - name: Validate resume-semantics.yaml
         run: check-jsonschema --schemafile schemas/semantics.schema.json cv-data/resume-semantics.yaml
 
+      - name: Validate two-page.yaml
+        run: check-jsonschema --schemafile schemas/two-page.schema.json cv-data/two-page.yaml
+
   schema-drift:
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -56,7 +59,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p /tmp/upstream-schemas
-          for name in resume semantics; do
+          for name in resume semantics two-page; do
             curl -fsS \
               "https://raw.githubusercontent.com/francisco-perez-sorrosal/cv-forge/v1/schemas/${name}.schema.json" \
               -o "/tmp/upstream-schemas/${name}.schema.json"
@@ -66,7 +69,7 @@ jobs:
         run: |
           set -euo pipefail
           status=0
-          for name in resume semantics; do
+          for name in resume semantics two-page; do
             if ! diff -u "schemas/${name}.schema.json" "/tmp/upstream-schemas/${name}.schema.json"; then
               echo "::error::schemas/${name}.schema.json has drifted from cv-forge@v1/schemas/${name}.schema.json"
               status=1

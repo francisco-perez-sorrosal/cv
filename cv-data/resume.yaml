@@ -39,6 +39,8 @@ personal_info:
     - network: Twitter
       url: https://x.com/fperezsorrosal
       username: fperezsorrosal
+    - network: Two-page CV PDF
+      url: https://github.com/francisco-perez-sorrosal/cv/releases/latest/download/FranciscoPerezSorrosal_CV_2pages.pdf
     - network: CV PDF
       url: https://github.com/francisco-perez-sorrosal/cv/releases/latest/download/FranciscoPerezSorrosal_CV.pdf
 
@@ -167,6 +169,103 @@ work:
       - "Continuous Learning: maintained cutting-edge expertise in rapidly evolving field."
     projects: []
 
+  - id: work-independent-projects-2025
+    institution_id: inst-independent
+    location: ""
+    department: ""
+    position: Personal Projects on Agentic AI
+    start_date: "2025"
+    end_date: ""
+    summary: Personal projects on software factories, agent memory and self-improving agents.
+    roles:
+      - Agentic AI
+      - AI Engineering
+    highlights: []
+    projects:
+      - id: proj-praxion-2025
+        name: Praxion
+        start_date: "2025-12"
+        end_date: ""
+        description: >-
+          A personal software factory for the whole development life cycle
+          (SDLC): specialized agents take a feature from a behavioral spec
+          through architecture, planning, code and tests to verification,
+          backed by more than 100 reusable skills. Built for Claude Code; also
+          works with Codex and Cursor.
+        url: https://github.com/francisco-perez-sorrosal/praxion
+        highlights: []
+        achievements: []
+        keywords:
+          - Multi-agent Pipelines
+          - Spec-driven Development
+          - Agent Skills
+          - Claude Code
+        roles:
+          - Creator
+
+      - id: proj-sandbook-2026
+        name: Sandbook
+        start_date: "2026-06"
+        end_date: ""
+        description: >-
+          A memory system for AI agents that combines readable Markdown files,
+          vector search and a knowledge graph, with background consolidation
+          and its own evaluation suite. Runs as a Python library, an MCP server
+          or a Claude Code plugin.
+        highlights: []
+        achievements: []
+        keywords:
+          - Agent Memory
+          - MCP
+          - Vector Search
+          - Knowledge Graphs
+        roles:
+          - Creator
+
+      - id: proj-knotica-2026
+        name: Knotica
+        start_date: "2026-07"
+        end_date: ""
+        description: >-
+          A self-improving LLM wiki, built on Karpathy's LLM-wiki pattern: an
+          agent turns sources into linked pages, DSPy tunes its prompts against
+          an evaluation score, and when new content makes answers worse it
+          tests prompt variants to repair them. No model weights change.
+        url: https://github.com/francisco-perez-sorrosal/knotica
+        highlights: []
+        achievements: []
+        keywords:
+          - Self-improving Systems
+          - DSPy
+          - MCP
+          - LLM Evaluation
+        roles:
+          - Creator
+
+      - id: proj-self-improving-agents-2026
+        name: Self-improving Agents
+        start_date: "2026-06"
+        end_date: "2026-08"
+        description: >-
+          Built a test bench where one agent rewrites another agent's harness,
+          generation after generation, scored on tau2-bench with sealed
+          held-out tasks and pre-registered statistical tests.
+        url: https://github.com/francisco-perez-sorrosal/introspection-self-improver
+        highlights: []
+        achievements:
+          - >-
+            Proposed a fix to SIA, Hexo AI's open-source self-improving agent
+            framework, that stops held-out answers from leaking to the agent
+            that makes the improvements.
+        keywords:
+          - Self-improving Agents
+          - Agent Evaluation
+          - tau2-bench
+          - SIA
+        roles:
+          - Creator
+          - Contributor
+
   - id: work-yahoo-kgs-2023
     institution_id: inst-yahoo
     location: Sunnyvale
@@ -254,7 +353,7 @@ work:
             Devised a solution to reduce the number of models maintained in
             production from ≈ 30 heterogeneous (heuristic-based, SVMs,
             Tree-based) to just 4, which encompass the main 4 meta-entity
-            types in YK.
+            types in Yahoo Knowledge.
           - >-
             Expanded entity type coverage to 20 new types of people entities
             (e.g., directors, producers, composers, writers, politicians) and
@@ -275,9 +374,9 @@ work:
         highlights: []
         achievements:
           - >-
-            Implemented a Ray Serve-based solution to deploy new YK models in
-            the cloud, optimizing for cost efficiency by evaluating CPU and
-            GPU-based approaches.
+            Implemented a Ray Serve-based solution to deploy new Yahoo
+            Knowledge models in the cloud, optimizing for cost efficiency by
+            evaluating CPU and GPU-based approaches.
         keywords:
           - Ray Serve
           - Cloud Inference
@@ -1169,12 +1268,41 @@ education:
     location: Spain
 
 skills:
+  - id: skill-agents
+    name: AI Agents
+    skills:
+      - name: General Agents
+        keywords:
+          - Pi
+          - Oh My Pi (OMP)
+          - Grok Bot
+      - name: Building
+        keywords:
+          - MCP Servers
+          - Agent Skills
+          - Claude Code Plugins
+          - Multi-agent Pipelines
+      - name: Memory
+        keywords:
+          - Markdown, Vector and Graph Memory
+          - Memory Consolidation
+          - LLM Wikis
+      - name: Evaluation
+        keywords:
+          - Held-out Evaluation
+          - Prompt Optimization (DSPy)
+          - tau2-bench
+      - name: Frameworks
+        keywords:
+          - OpenAI
+          - CrewAI
+          - AutoGen
+
   - id: skill-aiml
     name: AI/ML & Data Science
     skills:
       - name: AI/ML
         keywords:
-          - Agentic AI Frameworks (OpenAI, CrewAI, etc.)
           - HuggingFace Transformers
           - PyTorch
           - Scikit-learn
@@ -1200,20 +1328,24 @@ skills:
   - id: skill-programming
     name: Programming & Engineering
     skills:
-      - name: Tools
-        keywords:
-          - Agentic Tools (Cursor, Claude Code)
-          - Git
-          - GitHub Actions
-          - GitLab CI
-          - IntelliJ
-          - VSCode
       - name: Code
         keywords:
           - Python
           - Java
           - Rust
           - Go
+      - name: Harnesses
+        keywords:
+          - Claude Code
+          - Codex
+          - Grok Build
+      - name: Tools
+        keywords:
+          - Git
+          - GitHub Actions
+          - GitLab CI
+          - IntelliJ
+          - VSCode
       - name: Cloud
         keywords:
           - AWS

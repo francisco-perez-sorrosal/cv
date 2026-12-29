@@ -928,6 +928,59 @@ annotations:
         provenance: llm
         rationale: Highly available transaction activities
 
+  # --- Personal agent projects ---
+  - entryId: work-independent-projects-2025
+    topics:
+      - topicId: ai.agentic
+        confidence: 0.95
+        provenance: llm
+        rationale: Personal projects that build agents, their memory and their evaluation
+        primary: true
+
+  - entryId: proj-praxion-2025
+    topics:
+      - topicId: ai.agentic
+        confidence: 0.95
+        provenance: llm
+        rationale: Multi-agent pipeline that carries a feature from spec to verification
+        primary: true
+      - topicId: engineering.architecture
+        confidence: 0.75
+        provenance: llm
+        rationale: Turns software engineering practice into agents, skills and rules
+
+  - entryId: proj-sandbook-2026
+    topics:
+      - topicId: ai.agentic
+        confidence: 0.95
+        provenance: llm
+        rationale: Long-term memory system for AI agents
+        primary: true
+      - topicId: ai.knowledge-graphs
+        confidence: 0.75
+        provenance: llm
+        rationale: Graph tier of the memory, searched beside the vector tier
+
+  - entryId: proj-knotica-2026
+    topics:
+      - topicId: ai.agentic
+        confidence: 0.90
+        provenance: llm
+        rationale: Agent-maintained wiki that improves its own prompts
+        primary: true
+      - topicId: ai.llm
+        confidence: 0.80
+        provenance: llm
+        rationale: DSPy prompt optimization against an evaluation score
+
+  - entryId: proj-self-improving-agents-2026
+    topics:
+      - topicId: ai.agentic
+        confidence: 0.95
+        provenance: llm
+        rationale: One agent improves another agent's harness, measured on held-out tasks
+        primary: true
+
   # --- Standalone projects ---
   - entryId: proj-mdbook-bib
     topics:
@@ -1534,8 +1587,10 @@ skillProficiency:
     level: advanced
     provenance: llm
     evidence: >-
-      Deep-dive research of multi-agent systems. Evaluated AutoGen, CrewAI,
-      OpenAI frameworks. Active advisor to startups on agentic AI.
+      Builds a multi-agent software factory (Praxion), an agent memory system
+      (Sandbook), a self-improving LLM wiki (Knotica) and a test bench for
+      self-improving agents. Evaluated AutoGen, CrewAI, OpenAI frameworks.
+      Active advisor to startups on agentic AI.
 
   # Systems Skills
   - topicId: systems.transactions
