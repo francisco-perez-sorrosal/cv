@@ -68,6 +68,8 @@ experience:
         begins: Developed a deep learning pipeline
       - from: proj-kamino-mail-classification-2022
         begins: The resulting student models
+      - from: proj-kamino-mail-classification-2022
+        begins: Launched the student models
   - role: work-yahoo-ads-2021
     statements:
       - from: proj-contextual-targeting-2021
