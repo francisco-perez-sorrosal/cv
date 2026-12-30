@@ -43,14 +43,45 @@
       "title": "Emphasis",
       "type": "object"
     },
+    "ProjectPick": {
+      "additionalProperties": false,
+      "description": "A project told in some of its statements, named by how each begins.",
+      "properties": {
+        "begins": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Begins",
+          "type": "array"
+        },
+        "project": {
+          "title": "Project",
+          "type": "string"
+        }
+      },
+      "required": [
+        "project",
+        "begins"
+      ],
+      "title": "ProjectPick",
+      "type": "object"
+    },
     "RolePick": {
       "additionalProperties": false,
-      "description": "A role with either picked statements or whole projects under it.",
+      "description": "A role with either picked statements or projects under it.\n\nA project named by its id alone is told whole.",
       "properties": {
         "projects": {
           "default": [],
           "items": {
-            "type": "string"
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "$ref": "#/$defs/ProjectPick"
+              }
+            ]
           },
           "title": "Projects",
           "type": "array"
